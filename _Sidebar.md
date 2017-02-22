@@ -1,1 +1,3 @@
-Base de datos
+- Fragments
+- Preferencias 
+- Base de datos
