@@ -1,0 +1,3 @@
+##Definir un esquema y un contrato
+__
+Uno de los principios fundamentales de las bases de datos SQL es el esquema: una declaración formal de la manera en la que la base de datos está organizada. El esquema se refleja en las instrucciones SQL que utilizas para crear la base de datos. Tal vez te resulte útil crear una clase complementaria, denominada clase Contract, que especifica explícitamente el diseño del esquema de forma sistemática y autodocumentada.
