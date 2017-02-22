@@ -10,3 +10,6 @@ Una forma adecuada de organizar una clase Contract es poner definiciones que sea
 
 Así quedaría en mi proyecto.
 [CheckListContract.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/CheckListContract.java)
+
+##Crear la base de datos extendiendo de SQLiteOpenHelper.
+
