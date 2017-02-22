@@ -7,3 +7,6 @@ Una clase Contract es un contenedor para constantes que definen nombres de URI (
 Una forma adecuada de organizar una clase Contract es poner definiciones que sean globales para toda la base de datos en el nivel de raíz de la clase. Luego, hay que crear una clase interna para cada tabla que enumere las columnas.
 
 **Nota:** Mediante la implementación de la **interfaz BaseColumns**, tu clase interna puede heredar un campo de clave principal llamado _ID cuya existencia preverán algunas clases de Android como los adaptadores de cursores. Esto no es obligatorio, pero puede ayudar a que la base de datos trabaje de forma armoniosa con el marco de Android.
+
+Así quedaría en mi proyecto.
+[CheckListContract.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/CheckListContract.java)
