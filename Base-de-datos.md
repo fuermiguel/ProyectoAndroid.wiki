@@ -64,4 +64,5 @@ El comando SQLite **PRAGMA** es un comando especial para el uso de varias variab
 
 Referencias:
 - [http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/](http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/)
+- [https://developer.android.com/training/basics/data-storage/databases.html](https://developer.android.com/training/basics/data-storage/databases.html)
 
