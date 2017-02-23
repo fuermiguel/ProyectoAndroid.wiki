@@ -67,7 +67,7 @@ Crear clases modelo permite representar los registros de la base de datos como e
 
 ##CRUD Para La Base De Datos
 
-Todas las operaciones serán ejecutadas desde una clase auxiliar a la cuál denominaremos [OperacionesDB.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/OperacionesBD.java).
+Todas las operaciones serán ejecutadas desde una clase auxiliar a la cuál denominaremos [OperacionesBD.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/OperacionesBD.java).
 
 
 
