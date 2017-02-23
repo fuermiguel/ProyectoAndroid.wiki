@@ -61,3 +61,7 @@ Si queremos utilizar multiples tablas, no olvidar activar las llaves foraneas.
 
 El comando SQLite **PRAGMA** es un comando especial para el uso de varias variables de entorno y banderas de estado de SQLite. Para más información [PRAGMA](https://www.tutorialspoint.com/sqlite/sqlite_pragma.htm)
 
+
+Referencias:
+- [http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/](http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/)
+
