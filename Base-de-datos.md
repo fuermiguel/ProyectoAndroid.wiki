@@ -84,7 +84,7 @@ SQLite no autoincrementa la clave primaria. Tendremos que generar nosotros las c
     }
 
 
-
+Uno de los requisitos de los ContentProvider es tener una columna _ID, como clave única. En este punto, hay que tener en cuenta, que SQLite sólo admite un campo como clave primaria. Por ello, utilizaremos una columna, autonumérica, como clave primaria. Esta columna va a ser nuestra BaseColums._ID.
 
 Referencias:
 - [http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/](http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/)
