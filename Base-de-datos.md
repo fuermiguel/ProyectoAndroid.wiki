@@ -15,8 +15,10 @@ Así quedaría en mi proyecto.
 
 Al crear este manejador ten en cuenta definir los siguientes ingredientes:
  - El nombre de la base de datos y su versión actual.
- - El nombre de las tablas que crearás.
  - Las referencias de llaves foráneas. Este aspecto solo funciona desde Android Froyo 2.2 con la versión de Sqlite 3.6.19.
  - La sobrescritura del método onOpen() para agregar el soporte de llaves foráneas y las clausulas ON DELETE.
  - Los scripts SQL que usarás para implementar el modelo de datos.
  - Los cambios precisos en las tablas por si deseas actualizar la base de datos.
+
+Vamoa a usar el **patrón** Singleton Para SQLite
+    Creamos una nueva clase llamada ChekListDbHelper [CkekLisDbHelper.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ChekListDbHelper.java)que implementa un patrón singleton. Esto significa, poner su constructor principal como privado, definir un miembro estático de la clase y generar un método estático que permita la obtención del único miembro.
