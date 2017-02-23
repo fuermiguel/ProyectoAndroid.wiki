@@ -61,6 +61,12 @@ Si queremos utilizar multiples tablas, no olvidar activar las llaves foraneas.
 
 El comando SQLite **PRAGMA** es un comando especial para el uso de varias variables de entorno y banderas de estado de SQLite. Para más información [PRAGMA](https://www.tutorialspoint.com/sqlite/sqlite_pragma.htm)
 
+##Crear Modelos Para La Base De Datos
+
+Crear clases modelo permite representar los registros de la base de datos como entidades dentro de la app Android que pueden ayudarte a procesar eventos desde la vista. En nuestro caso tenemos dos entidades a representar(Deportes,Lista)
+
+
+
 
 Referencias:
 - [http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/](http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/)
