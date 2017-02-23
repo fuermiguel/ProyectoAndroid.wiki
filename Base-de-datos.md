@@ -25,6 +25,8 @@ Vamos a usar el **patrón Singleton** para SQLite.
 
 Creamos una nueva clase llamada [CkekLisDbHelper.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ChekListDbHelper.java) que implementa un patrón singleton. Esto significa, poner su constructor principal como privado, definir un miembro estático de la clase y generar un método estático que permita la obtención del único miembro.
 
+Si queremos utilizar multiples tablas, no olvidar activar las llaves foraneas.
+
      @Override
     public void onOpen(SQLiteDatabase db) {
         super.onOpen(db);
