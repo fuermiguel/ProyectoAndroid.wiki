@@ -19,6 +19,7 @@ Al crear este manejador ten en cuenta definir los siguientes ingredientes:
  - La sobrescritura del método onOpen() para agregar el soporte de llaves foráneas y las clausulas ON DELETE.
  - Los scripts SQL que usarás para implementar el modelo de datos.
  - Los cambios precisos en las tablas por si deseas actualizar la base de datos.
+ - Nota: Debido a esta posibilidad de que lleven bastante tiempo, asegúrate de llamar a getWritableDatabase() o getReadableDatabase() en un subproceso en segundo plano, como con AsyncTask o IntentService.
 
 Vamoa a usar el **patrón** Singleton Para SQLite
     Creamos una nueva clase llamada ChekListDbHelper [CkekLisDbHelper.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ChekListDbHelper.java) que implementa un patrón singleton. Esto significa, poner su constructor principal como privado, definir un miembro estático de la clase y generar un método estático que permita la obtención del único miembro.
