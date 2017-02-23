@@ -69,6 +69,20 @@ Crear clases modelo permite representar los registros de la base de datos como e
 
 Todas las operaciones serán ejecutadas desde una clase auxiliar a la cuál denominaremos [OperacionesBD.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/OperacionesBD.java).
 
+SQLite no autoincrementa la clave primaria. Tendremos que generar nosotros las claves primarias de nuestras tablas.
+
+     public static class Deportes {
+        public static String generarIdDeporte(){
+            return "D-" + UUID.randomUUID().toString();
+        }
+    }
+
+    public static class Lista {
+        public static String generarIdLista(){
+            return "L-" + UUID.randomUUID().toString();
+        }
+    }
+
 
 
 
