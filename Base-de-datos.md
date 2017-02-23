@@ -65,6 +65,8 @@ El comando SQLite **PRAGMA** es un comando especial para el uso de varias variab
 
 Crear clases modelo permite representar los registros de la base de datos como entidades dentro de la app Android que pueden ayudarte a procesar eventos desde la vista. En nuestro caso tenemos dos entidades a representar([Deporte](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/Deporte.java), [Lista](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/Lista.java)).
 
+##CRUD Para La Base De Datos
+
 
 
 
