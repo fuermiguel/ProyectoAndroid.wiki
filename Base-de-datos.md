@@ -90,6 +90,22 @@ Uno de los requisitos de los ContentProvider es tener una columna _ID, como clav
 
 Insertamos los datos en la base de datos pasando un objeto **ContentValues** al método insert():
 
+     public String insertarDeporte(Deporte deporte,Context context){
+        SQLiteDatabase db = ChekListDbHelper.getInstance(context).getWritableDatabase();
+
+        // Generar Pk
+        String id_deporte = CheckListContract.CheckListDeporte.generarIdDeporte();
+        
+        ContentValues valores = new ContentValues();
+        valores.put(CheckListContract.CheckListDeporte.ID_DEPORTE, id_deporte);
+        valores.put(CheckListContract.CheckListDeporte.COLUMN_NOMBRE, deporte.nombre);
+
+        // Insertar deporte
+        db.insertOrThrow(CheckListContract.CheckListDeporte.TABLE_NAME, null, valores);
+
+        return id_deporte;
+    }
+
 Referencias:
 - [http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/](http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/)
 - [https://developer.android.com/training/basics/data-storage/databases.html](https://developer.android.com/training/basics/data-storage/databases.html)
