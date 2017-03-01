@@ -109,4 +109,5 @@ Insertamos los datos en la base de datos pasando un objeto **ContentValues** al 
 Referencias:
 - [http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/](http://www.hermosaprogramacion.com/2016/01/base-de-datos-sqlite-en-android-con-multiples-tablas/)
 - [https://developer.android.com/training/basics/data-storage/databases.html](https://developer.android.com/training/basics/data-storage/databases.html)
+-[http://www.sqlite.org/foreignkeys.html](http://www.sqlite.org/foreignkeys.html)
 
