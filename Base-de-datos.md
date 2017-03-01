@@ -15,7 +15,7 @@ Así quedaría en mi proyecto.
 
 Al crear este manejador ten en cuenta definir los siguientes ingredientes:
  - El nombre de la base de datos y su versión actual.
- - Las referencias de llaves foráneas. Este aspecto solo funciona desde Android Froyo 2.2 con la versión de Sqlite 3.6.19.
+ - Las referencias de llaves foráneas. Este aspecto solo funciona desde Android Froyo 2.2 con la versión de Sqlite 3.6.19, aunque por defecto está desactivado.
  - La sobrescritura del método onOpen() para agregar el soporte de llaves foráneas y las clausulas ON DELETE.
  - Los scripts SQL que usarás para implementar el modelo de datos.
  - Los cambios precisos en las tablas por si deseas actualizar la base de datos.
