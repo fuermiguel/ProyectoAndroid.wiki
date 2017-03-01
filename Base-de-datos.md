@@ -45,7 +45,7 @@ Creamos una nueva clase llamada [CkekLisDbHelper.java](https://github.com/fuermi
        // this.contexto = context;
     }
 
-Si queremos utilizar integridad referencial entre multiples tablas, !!!!!no olvidar activar las llaves foraneas¡¡¡¡¡¡.
+Si queremos utilizar integridad referencial entre multiples tablas, !!!! No olvidar activar las llaves foraneas ¡¡¡¡¡.
 
      @Override
     public void onOpen(SQLiteDatabase db) {
