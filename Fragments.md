@@ -45,7 +45,7 @@ La primera es de **manera estática**, embebido dentro del xml del layout de la 
 
 [https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/res/layout/activity_items.xml](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/res/layout/activity_items.xml)
 
-La segunda forma se trata de insertar el fragmento en tiempo de ejecución **manera dinámica**. Lo que quiere decir que no usaremos el nodo <fragment>, si no que usaremos el estilo programático para añadir por código Java el fragmento a la actividad.
+La segunda forma se trata de insertar el fragmento en tiempo de ejecución **manera dinámica**. Lo que quiere decir que no usaremos el nodo <fragment>, si no que usaremos el estilo programático para añadir por código Java el fragmento a la actividad. Esto se hace usando la clase **FragmentManager** y la clase **FragmentTransaction** que permite añadir, borrar y remplazar fragmentos en el layout de la activity en tiempo de ejecución.
 
 
 **Nota:** El método findViewById() no funciona en el contexto del fragmento. Esto se debe a que el único que puede referenciar a todos los Views de un fragmento es el View padre del fragmento. Dicho view es obtenido cuando se infla el layout.
