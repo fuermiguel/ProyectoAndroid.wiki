@@ -153,10 +153,8 @@ La activity construye un fragmento con argumentos. El método habitual es crear 
                ...........................
      public static ItemDetailFragment newInstance(Item item) {
     	ItemDetailFragment fragmentItemDetail = new ItemDetailFragment();
-        Bundle args = new Bundle();
-		//Aquí pasamos el objeto completo(serializable), pero podria pasar un string con el nombre del deporte
-        //args.putSerializable("item", item);
-		args.putString("nombreDeporte", item.toString());
+        Bundle args = new Bundle(
+	args.putString("nombreDeporte", item.toString());
         fragmentItemDetail.setArguments(args);
         return fragmentItemDetail;
      }
