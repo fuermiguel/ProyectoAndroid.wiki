@@ -12,5 +12,5 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 Referencias:
 - [http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/](http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/)
 - [https://jarroba.com/fragments-fragmentos-en-android/](https://jarroba.com/fragments-fragmentos-en-android/)
-
+- [http://desarrollador-android.com/desarrollo/formacion/empezar-formacion/crear-una-interfaz-de-usuario-dinamica-con-fragments/crear-un-fragment-fragmento/](http://desarrollador-android.com/desarrollo/formacion/empezar-formacion/crear-una-interfaz-de-usuario-dinamica-con-fragments/crear-un-fragment-fragmento/)
 
