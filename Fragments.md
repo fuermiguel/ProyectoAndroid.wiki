@@ -55,7 +55,24 @@ Los fragmentos ebería generalmente poderse comunicar unicamente con su activida
 Hay tres formas de comunicación entre los fragmentos y su actividad padre.
 - Bundle    La Activity puede construir un fragmento y asignarle argumentos.
 - Methods   La Activity puede llamar métodos de una instancia del fragmento.
-- Listener  Los Fragmentos puden atender eventos en una activity via interface.
+- Listener  Los Fragmentos pueden atender eventos en una activity via interface.
+
+En nuestro código usamos la comunicación vía listener. Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
+
+    private void determinePaneLayout() {
+		//Busco el identificador del FrameLayout del layout dos paneles donde se insertará el fragment
+		//de manera programatica.
+		FrameLayout fragmentItemDetail = (FrameLayout) findViewById(R.id.flDetailContainer);
+		//Si existe puedo usarlo insertando en el el fragment detalles de item
+		if (fragmentItemDetail != null) {
+			isTwoPane = true;
+			//Si el fragmento está definido de forma estática lo puedo encontrar por su identificador.
+			ItemsListFragment fragmentItemsList = 
+				(ItemsListFragment)getFragmentManager().findFragmentById(R.id.fragmentItemsList);
+			//Para poder activar la comunicación vía listener de eventos.
+			**fragmentItemsList.setActivateOnItemClick(true);**
+		}
+	}
 
 
 
@@ -63,6 +80,7 @@ Hay tres formas de comunicación entre los fragmentos y su actividad padre.
 **Nota:** El método findViewById() no funciona en el contexto del fragmento. Esto se debe a que el único que puede referenciar a todos los Views de un fragmento es el View padre del fragmento. Dicho view es obtenido cuando se infla el layout.
 
 Para tener una referencia a este simplemente crearemos una instancia de tipo View y asignaremos el resultado al inflar el código XML. Luego invocaremos el método findViewById() desde la nueva instancia.
+
 
 Referencias:
 - [http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/](http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/)
