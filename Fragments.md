@@ -57,7 +57,28 @@ Hay tres formas de comunicación entre los fragmentos y su actividad padre.
 - Methods   La Activity puede llamar métodos de una instancia del fragmento.
 - Listener  Los Fragmentos pueden atender eventos en una activity via interface.
 
-En nuestro código usamos la comunicación vía listener. Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
+En nuestro código usamos la comunicación vía listener. 
+
+Si un fragmento necesita comunicar eventos a la activity, el fragmento debería definir una interface como un tipo interno y requerir que la actividad implemente esta interface.
+[https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListFragment.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListFragment.java)
+
+    @Override
+	public void onAttach(Activity activity) {
+		super.onAttach(activity);
+		if (activity instanceof OnItemSelectedListener) {
+			listener = (OnItemSelectedListener) activity;
+		} else {
+			throw new ClassCastException(activity.toString()
+					+ " must implement ItemsListFragment.OnItemSelectedListener");
+		}
+	}
+
+Y entonces en la activity implementamos el listener (OnItemSelectedListener):
+
+
+
+
+Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
 [https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListActivity.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListActivity.java)
 
     private void determinePaneLayout() {
