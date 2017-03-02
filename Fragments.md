@@ -45,6 +45,8 @@ La primera es a través del archivo layout de la actividad. Donde incluiremos un
 
 [https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/res/layout/activity_items.xml](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/res/layout/activity_items.xml)
 
+La segunda forma se trata de insertar el fragmento en tiempo de ejecución. Lo que quiere decir que no usaremos el nodo <fragment>, si no que usaremos el estilo programático para añadir por código Java el fragmento a la actividad.
+
 
 
 Referencias:
