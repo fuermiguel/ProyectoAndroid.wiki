@@ -150,6 +150,7 @@ El fragmento a añadir necesita un argumento item para poder rellenar el layout 
 La activity construye un fragmento con argumentos. El método habitual es crear un metodo estatico con argumentos llamado newInstance dentro el fragmento a crear y dentro de este método creamos el fragmento a añadir en tiempo de ejecución y le añadimos argumentos (Bundle).Esto esto se tiene que hacer así porque **los fragmentos deben tener un único constructor sin argumentos**.
    
      public class ItemDetailFragment extends Fragment {
+               ...........................
      public static ItemDetailFragment newInstance(Item item) {
     	ItemDetailFragment fragmentItemDetail = new ItemDetailFragment();
         Bundle args = new Bundle();
