@@ -14,9 +14,17 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 - Otra ventaja de usarlos es que permiten crear diseños de interfaces de usuario de múltiples vistas. ¿Qué quiere decir eso?, que los fragmentos son imprescindibles para generar actividades con diseños dinámicos, como por ejemplo el uso de pestañas de navegación, expand and collapse, stacking, etc.
 
 ###Ciclo de vida de un fragmento.
+
+Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemejan a las actividades. La diferencia esta en que el ciclo de vida de un fragmento depende del ciclo de vida de una actividad  y además un fragmento posee algunas características extras, ya que es muy común alterarlos en tiempo de ejecución
+
 <p align = "center">
 <img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/Ciclo-de-vida-explicado-de-un-fragmento-o-Fragment-de-Android-www.Jarroba.com_.png" width="350" height="700">
 </p>
+
+###Creando un fragmento embebido
+
+Los fragmentos son representados en el API de Android por la clase Fragment, por lo que cada vez que vayamos a crear un fragmento personalizado debemos crear una nueva clase que herede sus propiedades y comportamientos. Cabe aclarar que también podemos usar subclases de fragmentos creadas previamente en el API de Android como por ejemplo el ListFragment, DialogFragment, PreferenceFragment, etc. 
+
 
 Referencias:
 - [http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/](http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/)
