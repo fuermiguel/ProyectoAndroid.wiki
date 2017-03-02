@@ -145,8 +145,20 @@ Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
 
 ###Añadir un fragmento en tiempo de ejecución
 
-El fragmento de detalles necesita el argumento item para poder rellenar el layout con los datos adecuados. Utilizaremos comunicación Bundle.La activity construye un fragmento y le asigna argumentos
-Un método habitual es crear un metodo estatico con argumentos llamado newInstance dentro el fragmento a crear.Esto es debido a que **los fragmentos deben tener un único constructor sin argumentos**.
+El fragmento a añadir necesita un argumento item para poder rellenar el layout con los datos adecuados. Utilizaremos la **comunicación Bundle** para pasar este argumento al fragmento. 
+
+La activity construye un fragmento con argumentos. El método habitual es crear un metodo estatico con argumentos llamado newInstance dentro el fragmento a crear y dentro de este método creamos el fragmento a añadir en tiempo de ejecución y le añadimos argumentos (Bundle).Esto esto se tiene que hacer así porque **los fragmentos deben tener un único constructor sin argumentos**.
+    public class ItemDetailFragment extends Fragment {
+     public static ItemDetailFragment newInstance(Item item) {
+    	ItemDetailFragment fragmentItemDetail = new ItemDetailFragment();
+        Bundle args = new Bundle();
+		//Aquí pasamos el objeto completo(serializable), pero podria pasar un string con el nombre del deporte
+        //args.putSerializable("item", item);
+		args.putString("nombreDeporte", item.toString());
+        fragmentItemDetail.setArguments(args);
+        return fragmentItemDetail;
+     }
+    }
 
 Estos argumentos pasados al fragment se puden utilizar más tarde con onCreate. Podemos acceder a ellos para usarlos, en nuestro caso sería el item que nos indica el deporte seleccionado y así poder cargar la lista de cheking.
 
