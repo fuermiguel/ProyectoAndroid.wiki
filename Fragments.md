@@ -76,6 +76,8 @@ Al método de la interface implementado en la activity accedo desde el fragment 
 		}
 	}
 
+Dentro del listener de la lista llamamos al método implementado de la interface en la activity.
+
     @Override
 	public View onCreateView(LayoutInflater inflater, ViewGroup container,
 			Bundle savedInstanceState) {
@@ -98,6 +100,7 @@ Al método de la interface implementado en la activity accedo desde el fragment 
 		return view;
 	}
 
+En la activity está implementado el interface definido en el fragmento hijo.Es aquí donde se implementan las acciones a realizar cuando se selecciona un item en la lista. Dependiendo de si son dos paneles o uno se harán cosas diferentes. Si es uno se abre otra activity para ver los detalles, y si son dos se carga el layout de dos paneles.
 
     public class ItemsListActivity extends Activity implements OnItemSelectedListener {
           ...................
@@ -140,7 +143,7 @@ Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
 		}
 	}
 
-
+###Añadir un fragmneto en tiempo de ejecución
 
 
 **Nota:** El método findViewById() no funciona en el contexto del fragmento. Esto se debe a que el único que puede referenciar a todos los Views de un fragmento es el View padre del fragmento. Dicho view es obtenido cuando se infla el layout.
