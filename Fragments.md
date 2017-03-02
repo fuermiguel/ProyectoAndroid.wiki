@@ -41,7 +41,7 @@ Una cosa que hay que tener muy clara del método inflate() es **lo que lleva dem
 ###¿Cómo añadir el fragmento a la actividad?
 Una vez creada la clase y el layout que representa nuestro fragmento debemos añadirlo a la actividad. Existen dos formas para realizar este proceso.
 
-La primera es a través del archivo layout de la actividad. Donde incluiremos un componente XML de equivalencia para fragmentos llamado <Fragment>, el cual referenciará a la clase especifica extendida del fragmento para crear la jerarquía.
+La primera es de manera estática, embebido dentro del xml del layout de la activity. Este fragmento xml tendrá que hacer referencia a la clase del fragmento a insertar(Parámetro "name"), necesaria para crear la jerarquía.
 
 [https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/res/layout/activity_items.xml](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/res/layout/activity_items.xml)
 
