@@ -50,7 +50,7 @@ La segunda forma se trata de insertar el fragmento en tiempo de ejecución **man
 Esto se hace usando la clase **FragmentManager** y la clase **FragmentTransaction** que permite añadir, borrar y remplazar fragmentos en el layout de la activity en tiempo de ejecución.
 
 ###Comunicación con fragmentos
-Los fragmentos ebería generalmente poderse comunicar unicamente con su actividad padre. Los fragmentos se comunican a través de su actividad padre, permitiendo a la actividad manejar las entradas y salidas de datos del fragmento hacia otros fragmentos o activitys. Por lo tanto las activity padres e fragmentos son las que gestionan la actividad de los fragmentos hijos.
+Los fragmentos deberían generalmente poderse comunicar unicamente con su actividad padre, permitiendo a la actividad manejar las entradas y salidas de datos del fragmento hacia otros fragmentos o activitys. Por lo tanto las activity padres de fragmentos son las que gestionan la actividad de los fragmentos hijos.
 
 Hay tres formas de comunicación entre los fragmentos y su actividad padre.
 - Bundle    La Activity puede construir un fragmento y asignarle argumentos.
@@ -59,7 +59,10 @@ Hay tres formas de comunicación entre los fragmentos y su actividad padre.
 
 En nuestro código usamos la comunicación vía listener. 
 
-Si un fragmento necesita comunicar eventos a la activity, el fragmento debería definir una interface como un tipo interno y requerir que la actividad implemente esta interface.
+Si un fragmento necesita comunicar eventos a la activity, el fragmento debería definir una interface como un tipo interno y requerir que la actividad implemente esta interface. Cuando el fragmento captura el evento llama al método de la interface que sabe está implementado en la activity padre y en esta llamada puede pasarle argumentos que pueda utilizar la activity, en nuestro caso el item seleccionado en la lista.
+
+Al método de la interface implementado en la activity accedo desde el fragment desde la activity que me pasa el método onAttach del fragment a la que puedo hacer un casting y quedarme con la interface que implementa.
+
 [https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListFragment.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListFragment.java)
 
     @Override
@@ -73,7 +76,47 @@ Si un fragmento necesita comunicar eventos a la activity, el fragmento debería 
 		}
 	}
 
-Y entonces en la activity implementamos el listener (OnItemSelectedListener):
+    @Override
+	public View onCreateView(LayoutInflater inflater, ViewGroup container,
+			Bundle savedInstanceState) {
+		// Inflate view
+		View view = inflater.inflate(R.layout.fragment_items_list, container,
+				false);
+		// Bind adapter to ListView
+		lvItems = (ListView) view.findViewById(R.id.lvItems);
+		lvItems.setAdapter(adapterDeportes);
+		lvItems.setOnItemClickListener(new OnItemClickListener() {
+			@Override
+			public void onItemClick(AdapterView<?> adapterView, View item, int position,
+					long rowId) {
+				// Retrieve item based on position
+				Item i = adapterDeportes.getItem(position);
+		// llamo al método implemantado en la activity padre de la interface definida en este fragment.
+				listener.onItemSelected(i);
+			}
+		});
+		return view;
+	}
+
+
+    public class ItemsListActivity extends Activity implements OnItemSelectedListener {
+          ...................
+    @Override
+	public void onItemSelected(Item item) {
+		if (isTwoPane) { // si tenemos pantalla grande remplazamos el layout por el de pantalla
+			// grande y no tenemos que llamar a otra activity para mostrar los detalles
+			ItemDetailFragment fragmentItem = ItemDetailFragment.newInstance(item);
+			FragmentTransaction ft = getFragmentManager().beginTransaction();
+			ft.replace(R.id.flDetailContainer, fragmentItem);
+			ft.commit();
+		} else { // Son actividades separadas
+			// Lanzamos la activity detalles con intent.
+			Intent i = new Intent(this, ItemDetailActivity.class);
+			i.putExtra("item", item);
+			startActivity(i);
+		}
+	}
+    }
 
 
 
