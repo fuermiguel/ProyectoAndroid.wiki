@@ -5,7 +5,7 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 
 - Un fragmento es una sección “modular” de interfaz de usuario embebida dentro de una actividad anfitriona, el cual permite versatilidad y optimización de diseño. Se trata de miniactividades contenidas dentro de una actividad anfitriona, manejando su propio diseño (un recurso layout propio) y ciclo de vida, recibiendo sus propios eventos de entrada, y pudiendose añadir o eliminar mientras la actividad se está ejecutando.
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/android-fragmento.jpg" width="100" height="200">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/android-fragmento.jpg" width="200" height="300">
 </p>
 - Estas nuevas entidades permiten reusar código y ahorrar tiempo de diseño a la hora de desarrollar una aplicación. Los fragmentos facilitan el despliegue de las aplicaciones en cualquier tipo de tamaño de pantalla y orientación.
 <p align = "center">
