@@ -10,5 +10,7 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 - Otra ventaja de usarlos es que permiten crear diseños de interfaces de usuario de múltiples vistas. ¿Qué quiere decir eso?, que los fragmentos son imprescindibles para generar actividades con diseños dinámicos, como por ejemplo el uso de pestañas de navegación, expand and collapse, stacking, etc.
 
 Referencias:
+- [http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/](http://www.hermosaprogramacion.com/2014/09/android-aplicaciones-fragmento/)
+- [https://jarroba.com/fragments-fragmentos-en-android/](https://jarroba.com/fragments-fragmentos-en-android/)
 
 
