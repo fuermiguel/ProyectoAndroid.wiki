@@ -143,7 +143,14 @@ Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
 		}
 	}
 
-###Añadir un fragmneto en tiempo de ejecución
+###Añadir un fragmento en tiempo de ejecución
+
+El fragmento de detalles necesita el argumento item para poder rellenar el layout con los datos adecuados. Utilizaremos comunicación Bundle.La activity construye un fragmento y le asigna argumentos
+Un método habitual es crear un metodo estatico con argumentos llamado newInstance dentro el fragmento a crear.Esto es debido a que **los fragmentos deben tener un único constructor sin argumentos**.
+
+Estos argumentos pasados al fragment se puden utilizar más tarde con onCreate. Podemos acceder a ellos para usarlos, en nuestro caso sería el item que nos indica el deporte seleccionado y así poder cargar la lista de cheking.
+
+
 
 
 **Nota:** El método findViewById() no funciona en el contexto del fragmento. Esto se debe a que el único que puede referenciar a todos los Views de un fragmento es el View padre del fragmento. Dicho view es obtenido cuando se infla el layout.
