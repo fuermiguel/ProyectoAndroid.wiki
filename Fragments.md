@@ -49,6 +49,16 @@ La segunda forma se trata de insertar el fragmento en tiempo de ejecución **man
 
 Esto se hace usando la clase **FragmentManager** y la clase **FragmentTransaction** que permite añadir, borrar y remplazar fragmentos en el layout de la activity en tiempo de ejecución.
 
+###Comunicación con fragmentos
+Los fragmentos ebería generalmente poderse comunicar unicamente con su actividad padre. Los fragmentos se comunican a través de su actividad padre, permitiendo a la actividad manejar las entradas y salidas de datos del fragmento hacia otros fragmentos o activitys. Por lo tanto las activity padres e fragmentos son las que gestionan la actividad de los fragmentos hijos.
+
+Hay tres formas de comunicación entre los fragmentos y su actividad padre.
+- Bundle    La Activity puede construir un fragmento y asignarle argumentos.
+- Methods   La Activity puede llamar métodos de una instancia del fragmento.
+- Listener  Los Fragmentos puden atender eventos en una activity via interface.
+
+
+
 
 **Nota:** El método findViewById() no funciona en el contexto del fragmento. Esto se debe a que el único que puede referenciar a todos los Views de un fragmento es el View padre del fragmento. Dicho view es obtenido cuando se infla el layout.
 
