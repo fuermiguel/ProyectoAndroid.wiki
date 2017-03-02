@@ -148,7 +148,8 @@ Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
 El fragmento a añadir necesita un argumento item para poder rellenar el layout con los datos adecuados. Utilizaremos la **comunicación Bundle** para pasar este argumento al fragmento. 
 
 La activity construye un fragmento con argumentos. El método habitual es crear un metodo estatico con argumentos llamado newInstance dentro el fragmento a crear y dentro de este método creamos el fragmento a añadir en tiempo de ejecución y le añadimos argumentos (Bundle).Esto esto se tiene que hacer así porque **los fragmentos deben tener un único constructor sin argumentos**.
-    public class ItemDetailFragment extends Fragment {
+   
+     public class ItemDetailFragment extends Fragment {
      public static ItemDetailFragment newInstance(Item item) {
     	ItemDetailFragment fragmentItemDetail = new ItemDetailFragment();
         Bundle args = new Bundle();
