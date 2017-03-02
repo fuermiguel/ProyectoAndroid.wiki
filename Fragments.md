@@ -64,7 +64,8 @@ En nuestro código usamos la comunicación vía listener. Para poder asignarle e
 		//Busco el identificador del FrameLayout del layout dos paneles donde se insertará el fragment
 		//de manera programatica.
 		FrameLayout fragmentItemDetail = (FrameLayout) findViewById(R.id.flDetailContainer);
-		//Si existe puedo usarlo insertando en el el fragment detalles de item
+		//Si existe, activo la comunicación del fragmento con la activity para poder escuchar los eventos
+                //que se producen sobre la lista en el activity.
 		if (fragmentItemDetail != null) {
 			isTwoPane = true;
 			//Si el fragmento está definido de forma estática lo puedo encontrar por su identificador.
