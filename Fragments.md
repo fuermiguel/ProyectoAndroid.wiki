@@ -58,6 +58,7 @@ Hay tres formas de comunicación entre los fragmentos y su actividad padre.
 - Listener  Los Fragmentos pueden atender eventos en una activity via interface.
 
 En nuestro código usamos la comunicación vía listener. Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
+[https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListActivity.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ItemsListActivity.java)
 
     private void determinePaneLayout() {
 		//Busco el identificador del FrameLayout del layout dos paneles donde se insertará el fragment
@@ -70,7 +71,7 @@ En nuestro código usamos la comunicación vía listener. Para poder asignarle e
 			ItemsListFragment fragmentItemsList = 
 				(ItemsListFragment)getFragmentManager().findFragmentById(R.id.fragmentItemsList);
 			//Para poder activar la comunicación vía listener de eventos.
-			**fragmentItemsList.setActivateOnItemClick(true);**
+			fragmentItemsList.setActivateOnItemClick(true);
 		}
 	}
 
