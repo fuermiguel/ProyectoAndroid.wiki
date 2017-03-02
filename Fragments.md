@@ -15,7 +15,7 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 
 ###Ciclo de vida de un fragmento.
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/Ciclo-de-vida-explicado-de-un-fragmento-o-Fragment-de-Android-www.Jarroba.com_.png" width="300" height="600">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/Ciclo-de-vida-explicado-de-un-fragmento-o-Fragment-de-Android-www.Jarroba.com_.png" width="350" height="700">
 </p>
 
 Referencias:
