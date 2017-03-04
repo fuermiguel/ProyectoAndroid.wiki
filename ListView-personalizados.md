@@ -18,3 +18,6 @@ Consultamos los deportes a través de la clase de java encargada y obtenemos un 
 
 El Adapter personalizado se puede ver en: [https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/AdapterDeportes.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/AdapterDeportes.java)
 
+Referencias
+- [http://www.proyectosimio.com/es/programacion-android-listview-adapter-personalizado-i/](http://www.proyectosimio.com/es/programacion-android-listview-adapter-personalizado-i/)
+
