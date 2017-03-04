@@ -49,19 +49,19 @@ La segunda forma se trata de insertar el fragmento en tiempo de ejecución **man
 
 Esto se hace usando la clase **FragmentManager** y la clase **FragmentTransaction** que permite añadir, borrar y remplazar fragmentos en el layout de la activity en tiempo de ejecución.
 
-- Paso 1: Obtener una instancia del FragmentManager
+- **Paso 1:** Obtener una instancia del FragmentManager
 
 Este paso es sencillo. Declararemos un objeto de tipo FragmentManager en el método onCreate() de la actividad y luego le asignaremos la instancia con el método getFragmentManager() de la clase Activity, el cual retorna en una referencia al FragmentManager
 
-- Paso 2: Crear la instancia de la transacción
+- **Paso 2:** Crear la instancia de la transacción
 
 Ahora crearemos una nueva transacción usando una instancia de la clase FragmentTransaction y el método beginTransaction() del administrador de fragmentos
 
-- Paso 3: Crear un nuevo fragmento y añadirlo a la actividad
+- **Paso 3:** Crear un nuevo fragmento y añadirlo a la actividad
 
 Instancia un nuevo fragmento de la clase CountFragment y luego añadelo al layout de la actividad a través del método add() de la transacción.
 
-- Paso 4: Confirmar los cambios
+- **Paso 4:** Confirmar los cambios
 
 Por último ordenamos que los cambios surtan efecto mediante el método commit() de la clase FragmentTransaction. Si estas familiarizado con transacciones en SQL, puedes relacionarlo con la instrucción COMMIT, ambas tienen un propósito muy similar.
 
