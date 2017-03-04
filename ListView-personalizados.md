@@ -16,4 +16,4 @@ Consultamos los deportes a través de la clase de java encargada y obtenemos un 
 		//Un adapter personalizado
 		adapterDeportes = new AdapterDeportes(getActivity(),lista_deportes);
 
-
+https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/AdapterDeportes.java
