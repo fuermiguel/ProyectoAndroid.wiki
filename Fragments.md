@@ -196,4 +196,5 @@ Referencias:
 - [http://desarrollador-android.com/desarrollo/formacion/empezar-formacion/crear-una-interfaz-de-usuario-dinamica-con-fragments/crear-un-fragment-fragmento/](http://desarrollador-android.com/desarrollo/formacion/empezar-formacion/crear-una-interfaz-de-usuario-dinamica-con-fragments/crear-un-fragment-fragmento/)
 - [https://jarroba.com/inflate-en-android-inflar-y-adjuntar-views/](https://jarroba.com/inflate-en-android-inflar-y-adjuntar-views/)
 - [http://guides.codepath.com/android/Creating-and-Using-Fragments](http://guides.codepath.com/android/Creating-and-Using-Fragments)
+- [http://gpmess.com/blog/2014/04/16/buenas-practicas-usando-fragments-en-android/](http://gpmess.com/blog/2014/04/16/buenas-practicas-usando-fragments-en-android/)
 
