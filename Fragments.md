@@ -75,8 +75,7 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
       }catch(CastClassException ex){
         Log.e("ExampleFragment", "El Activity debe implementar la interfaz FragmentIterationListener");
       }
-    }
-
+     }
     
 - Instanciar todos los objetos que no sean vistas(Buttons, ListViews, TextViews) en el método onCreate()
 - Cargar el layout en el método onCreateView() esto es obligatorio, y se hace de la siguiente manera:
