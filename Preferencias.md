@@ -5,7 +5,7 @@ La clase de SharedPreferences ofrece un marco general que te permite guardar y r
 Necesitamos un objeto de SharedPreferences para la aplicación, hay que guardar los elementos seleccionados en la lista de checking.
 
 Vamos a usar getPreferences()
-- getPreferences(): usamos esta opción porque solo necesitamos un archivo de preferencias para la actividad. Debido a que este será el único archivo de preferencias para la actividad, no hace falta proporcionarle un nombre.
+- **getPreferences()**: usamos esta opción porque solo necesitamos un archivo de preferencias para la actividad. Debido a que este será el único archivo de preferencias para la actividad, no hace falta proporcionarle un nombre.
 
 Para escribir valores, hacer lo siguiente:
 
