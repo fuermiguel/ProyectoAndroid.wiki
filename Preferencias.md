@@ -16,3 +16,6 @@ Para escribir valores, hacer lo siguiente:
 - Confirmar los nuevos valores con commit().
 
 Para leer valores, usar métodos de SharedPreferences, como getBoolean() y getString().
+
+Referencias:
+https://www.tutorialspoint.com/android/android_shared_preferences.htm
