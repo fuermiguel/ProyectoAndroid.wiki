@@ -109,6 +109,36 @@ Instanciar los objetos que si son vistas, también durante onCreateView():
       return v;
     }
 
+Fijar todos los parámetros que queramos de nuestras vistas y restaurar estados en onViewCreated():
+
+    @Override
+    public void onViewCreated(View view, Bundle savedInstanceState) {
+      super.onViewCreated(view, savedInstanceState);
+      listView.setAdapter(new MyListAdapter);
+      textView.setText("Hola mundo");
+      if(savedInstanceState !=null){
+        textView.setText(savedInstanceState.getString("helloWorld");
+      }
+    }
+
+Fijar los parámetros que tengan que ver con el Activity en onActivityCreated():
+
+    //El Activity que contiene el Fragment ha terminado su creación
+    @Override
+    public void onActivityCreated(Bundle savedInstanceState) {
+      super.onActivityCreated(savedInstanceState);
+      setHasOptionsMenu(true); //Indicamos que este Fragment tiene su propio menu de opciones
+    }
+
+Eliminar la referencia al Callback durante onDetach():
+
+    //El Fragment ha sido quitado de su Activity y ya no está disponible
+    @Override
+    public void onDetach() {
+      mCallback = null;
+      super.onDetach();
+    }
+
 ###Creando un fragmento embebido
 
 Los fragmentos son representados en el API de Android por la clase Fragment, por lo que cada vez que vayamos a crear un fragmento personalizado debemos crear una nueva clase que herede sus propiedades y comportamientos. Cabe aclarar que también podemos usar subclases de fragmentos creadas previamente en el API de Android como por ejemplo el ListFragment, DialogFragment, PreferenceFragment, etc. 
