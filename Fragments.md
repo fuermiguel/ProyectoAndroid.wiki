@@ -95,6 +95,7 @@ Cargar el layout en el método onCreateView() esto es obligatorio, y se hace de 
     }
 
 Instanciar los objetos que si son vistas, también durante onCreateView():
+
     //El Fragment va a cargar su layout, el cual debemos especificar
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
