@@ -183,7 +183,7 @@ Sin embargo, imaginad que nuestro Fragment necesita unos parámetros que debemos
 Estos argumentos pasados al fragment se puden utilizar más tarde con onCreate. Podemos acceder a ellos para usarlos, en nuestro caso sería el item que nos indica el deporte seleccionado y así poder cargar la lista de cheking.
 
 
-
+**Nota:**Otro dato importante es NUNCA ocultar la visibilidad del constructor vacío public 
 
 **Nota:** El método findViewById() no funciona en el contexto del fragmento. Esto se debe a que el único que puede referenciar a todos los Views de un fragmento es el View padre del fragmento. Dicho view es obtenido cuando se infla el layout.
 
