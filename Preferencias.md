@@ -7,6 +7,8 @@ Necesitamos un objeto de SharedPreferences para la aplicación, hay que guardar 
 Vamos a usar getPreferences()
 - **getPreferences()**: usamos esta opción porque solo necesitamos un archivo de preferencias para la actividad. Debido a que este será el único archivo de preferencias para la actividad, no hace falta proporcionarle un nombre.
 
+Como los valores a guardar están en un fragments habrá que utilizar las preferencias compartidas dentro del fragmnet.
+
 Para escribir valores, hacer lo siguiente:
 
 - Llamar a edit() para obtener un SharedPreferences.Editor.
