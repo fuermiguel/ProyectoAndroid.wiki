@@ -21,7 +21,7 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
 <img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/Ciclo-de-vida-explicado-de-un-fragmento-o-Fragment-de-Android-www.Jarroba.com_.png" width="350" height="700">
 </p>
 
-//El fragment se ha adjuntado al Activity
+    //El fragment se ha adjuntado al Activity
     @Override
     public void onAttach(Activity activity) {
         super.onAttach(activity);
