@@ -65,7 +65,6 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
     }
 
 - Fijar las callback para interactuar con el Activity durante onAttach():
-
     //El fragment se ha adjuntado al Activity
     @Override
     public void onAttach(Activity activity) {
@@ -77,6 +76,7 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
       }
     }
 
+    
 - Instanciar todos los objetos que no sean vistas(Buttons, ListViews, TextViews) en el método onCreate()
 - Cargar el layout en el método onCreateView() esto es obligatorio, y se hace de la siguiente manera:
     //El Fragment va a cargar su layout, el cual debemos especificar
