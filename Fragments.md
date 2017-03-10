@@ -21,6 +21,49 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
 <img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/Ciclo-de-vida-explicado-de-un-fragmento-o-Fragment-de-Android-www.Jarroba.com_.png" width="350" height="700">
 </p>
 
+//El fragment se ha adjuntado al Activity
+    @Override
+    public void onAttach(Activity activity) {
+        super.onAttach(activity);
+    }
+     
+    //El Fragment ha sido creado        
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+    }
+     
+    //El Fragment va a cargar su layout, el cual debemos especificar
+    @Override
+    public View onCreateView(LayoutInflater inflater, ViewGroup container,
+                             Bundle savedInstanceState) {
+        super.onCreateView(inflater, container, savedInstanceState);        
+    }
+     
+    //La vista de layout ha sido creada y ya está disponible
+    @Override
+    public void onViewCreated(View view, Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+    }
+     
+    //La vista ha sido creada y cualquier configuración guardada está cargada
+    @Override
+    public void onViewStateRestored(Bundle savedInstanceState) {
+        super.onViewStateRestored(savedInstanceState);
+    }
+     
+    //El Activity que contiene el Fragment ha terminado su creación
+    @Override
+    public void onActivityCreated(Bundle savedInstanceState) {
+        super.onActivityCreated(savedInstanceState);
+    }
+     
+    //El Fragment ha sido quitado de su Activity y ya no está disponible
+    @Override
+    public void onDetach() {
+        super.onDetach();
+    }
+
 ###Creando un fragmento embebido
 
 Los fragmentos son representados en el API de Android por la clase Fragment, por lo que cada vez que vayamos a crear un fragmento personalizado debemos crear una nueva clase que herede sus propiedades y comportamientos. Cabe aclarar que también podemos usar subclases de fragmentos creadas previamente en el API de Android como por ejemplo el ListFragment, DialogFragment, PreferenceFragment, etc. 
