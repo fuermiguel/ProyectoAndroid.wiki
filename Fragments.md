@@ -64,6 +64,8 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
         super.onDetach();
     }
 
+###Recomendaciones de como usar los métodos del ciclo de vida
+
 Fijar las callback para interactuar con el Activity durante onAttach():
 
     
@@ -79,8 +81,10 @@ Fijar las callback para interactuar con el Activity durante onAttach():
     }
      
     
-- Instanciar todos los objetos que no sean vistas(Buttons, ListViews, TextViews) en el método onCreate()
-- Cargar el layout en el método onCreateView() esto es obligatorio, y se hace de la siguiente manera:
+Instanciar todos los objetos que no sean vistas(Buttons, ListViews, TextViews) en el método onCreate()
+
+Cargar el layout en el método onCreateView() esto es obligatorio, y se hace de la siguiente manera:
+
     //El Fragment va a cargar su layout, el cual debemos especificar
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
@@ -89,7 +93,8 @@ Fijar las callback para interactuar con el Activity durante onAttach():
       View v =  inflater.inflate(R.layout.examplefragment_view, container, false);
       return v;
     }
-- Instanciar los objetos que si son vistas, también durante onCreateView():
+
+Instanciar los objetos que si son vistas, también durante onCreateView():
     //El Fragment va a cargar su layout, el cual debemos especificar
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
