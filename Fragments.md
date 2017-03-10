@@ -163,7 +163,11 @@ Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
 
 El fragmento a añadir necesita un argumento item para poder rellenar el layout con los datos adecuados. Utilizaremos la **comunicación Bundle** para pasar este argumento al fragmento. 
 
-La activity construye un fragmento con argumentos. El método habitual es crear un metodo estatico con argumentos llamado newInstance dentro el fragmento a crear y dentro de este método creamos el fragmento a añadir en tiempo de ejecución y le añadimos argumentos (Bundle).Esto esto se tiene que hacer así porque **los fragmentos deben tener un único constructor sin argumentos**.
+Para instanciar un Fragment, generalmente podemos hacer una llamada a new como haríamos con cualquier otro objeto:
+	
+    Fragment myFragment = new Fragment();
+
+Sin embargo, imaginad que nuestro Fragment necesita unos parámetros que debemos pasarle desde nuestro Activity, lo cual podemos hacer utilizando el método setArguments(). **Un error muy común** y que es conducente a muchos fallos es crear el Fragment y luego utilizar setArguments() en algún momento de nuestra conveniencia, pero la documentación de Android es muy explicita en que setArguments() debe ser llamado nada más crear el Fragment, y si lo llamamos después los argumentos no se adjuntarán. ¿Qué hacemos pues? Sencillo, a la hora de construir nuestra clase Fragment, crearemos un constructor estático llamado newInstance() al que pasaremos los argumentos. 
    
      public class ItemDetailFragment extends Fragment {
                ...........................
