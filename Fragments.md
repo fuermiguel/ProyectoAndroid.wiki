@@ -64,7 +64,7 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
         super.onDetach();
     }
 
-- Fijar las callback para interactuar con el Activity durante onAttach():
+Fijar las callback para interactuar con el Activity durante onAttach():
 
     
     //El fragment se ha adjuntado al Activity
