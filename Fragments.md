@@ -107,7 +107,7 @@ Instanciar los objetos que si son vistas, también durante onCreateView():
          listView = (ListView) v.findViewById(R.id.mylistview);
       }
       return v;
-  }
+    }
 
 ###Creando un fragmento embebido
 
