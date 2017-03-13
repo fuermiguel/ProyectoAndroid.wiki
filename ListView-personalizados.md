@@ -24,7 +24,7 @@ Supongamos que tenemos un ListView personalizado y en cada item de la lista hay 
 
 Lo solucionamos con las SharedPreferences que hacian falta de todas formas para mantener el estado de las listas de checking. Cuando lo chequeo las almaceno y cuando cargo la lista los recupero.
 
-**almaceno**
+**Almaceno**
 
     SharedPreferences preferences = getSharedPreferences("MisPreferencias", MODE_APPEND);
         SharedPreferences.Editor editor = preferences.edit();
