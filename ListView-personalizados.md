@@ -18,6 +18,24 @@ Consultamos los deportes a través de la clase de java encargada y obtenemos un 
 
 El Adapter personalizado se puede ver en: [https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/AdapterDeportes.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/AdapterDeportes.java)
 
+####Problemas listas reutilizables
+
+Supongamos que tenemos un ListView personalizado y en cada item de la lista hay un TextView con un Checkbox. El problema viene dado cuando chequeamos el Checkbox, nos movemos por la lista y al volver, ese checkbox ya no esta chequeado. Android solo carga los elementos que se muestran en pantalla para ahorrar batería.
+
+Lo solucionamos con las SharedPreferences que hacian falta de todas formas para mantener el estado de las listas de checking.
+
+     SharedPreferences preferences = activity.getSharedPreferences("MisPreferencias", MODE_PRIVATE);
+        if (preferences != null) {
+            Map<String, ?> allEntries = preferences.getAll();
+            for (Map.Entry<String, ?> entry : allEntries.entrySet()) {
+                if (entry.getKey().equals(detalle_lista.getText().toString()) &&
+                        entry.getValue().toString().equals("true")) {
+                    checkBox.setChecked(true);
+                }
+            }
+        }
+
+
 Referencias
 - [http://www.proyectosimio.com/es/programacion-android-listview-adapter-personalizado-i/](http://www.proyectosimio.com/es/programacion-android-listview-adapter-personalizado-i/)
 
