@@ -22,7 +22,24 @@ El Adapter personalizado se puede ver en: [https://github.com/fuermiguel/Proyect
 
 Supongamos que tenemos un ListView personalizado y en cada item de la lista hay un TextView con un Checkbox. El problema viene dado cuando chequeamos el Checkbox, nos movemos por la lista y al volver, ese checkbox ya no esta chequeado. Android solo carga los elementos que se muestran en pantalla para ahorrar batería.
 
-Lo solucionamos con las SharedPreferences que hacian falta de todas formas para mantener el estado de las listas de checking.
+Lo solucionamos con las SharedPreferences que hacian falta de todas formas para mantener el estado de las listas de checking. Cuando lo chequeo las almaceno y cuando cargo la lista los recupero.
+
+**almaceno:**
+
+    SharedPreferences preferences = getSharedPreferences("MisPreferencias", MODE_APPEND);
+        SharedPreferences.Editor editor = preferences.edit();
+
+        CheckBox checkBox = (CheckBox) v;
+
+        if (checkBox.isChecked()) {
+            editor.putString(detalle, "true");
+        }else{
+            editor.remove(detalle);
+        }
+
+        editor.commit();
+
+**Recupero**
 
      SharedPreferences preferences = activity.getSharedPreferences("MisPreferencias", MODE_PRIVATE);
         if (preferences != null) {
