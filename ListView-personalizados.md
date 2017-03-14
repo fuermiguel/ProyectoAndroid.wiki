@@ -1,4 +1,4 @@
-##ListView personalizados
+## ListView personalizados
 
 utilizaremos el control ListView y gestionando su contenido con un Adapter personalizado, conseguiremos que lo que visualicemos en cada celda de la lista esté diseñado por nosotros mismos. Por lo que por un lado tendremos que crear una vista de cada ítem del ListView, que será la base que utilicemos para poder mostrar los datos, y por otro nuestra propia clase que actúe como Adapter.
 
@@ -18,7 +18,7 @@ Consultamos los deportes a través de la clase de java encargada y obtenemos un 
 
 El Adapter personalizado se puede ver en: [https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/AdapterDeportes.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/AdapterDeportes.java)
 
-####Problemas listas reutilizables
+### Problemas listas reutilizables
 
 Supongamos que tenemos un ListView personalizado y en cada item de la lista hay un TextView con un Checkbox. El problema viene dado cuando chequeamos el Checkbox, nos movemos por la lista y al volver, ese checkbox ya no esta chequeado. Android solo carga los elementos que se muestran en pantalla para ahorrar batería.
 
