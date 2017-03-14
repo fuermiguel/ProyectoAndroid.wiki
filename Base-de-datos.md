@@ -42,7 +42,6 @@ Creamos una nueva clase llamada [CkekLisDbHelper.java](https://github.com/fuermi
 
     private ChekListDbHelper(Context context) {
         super(context, NOMBRE_BASE_DATOS, null, VERSION_ACTUAL);
-       // this.contexto = context;
     }
 
 Si queremos utilizar integridad referencial entre multiples tablas, !!!! No olvidar activar las llaves foraneas ¡¡¡¡¡.
