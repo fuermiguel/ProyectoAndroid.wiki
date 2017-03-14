@@ -8,6 +8,6 @@ El proyecto va a consistir en un aplicación android que muestre una vetana con 
 - Se podrá introducir nuevos deportes y su lista de checking asociada.
 
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Aplicacion/screenshot.jpg" width="200" height="300">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Aplicacion/screenshot.jpg" width="300" height="400">
 </p>
 
