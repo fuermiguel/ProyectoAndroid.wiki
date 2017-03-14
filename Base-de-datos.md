@@ -1,4 +1,4 @@
-##Definir un esquema y un contrato
+## Definir un esquema y un contrato
 
 Uno de los principios fundamentales de las bases de datos SQL es el esquema: una declaración formal de la manera en la que la base de datos está organizada. El esquema se refleja en las instrucciones SQL que utilizas para crear la base de datos. Tal vez te resulte útil crear una clase complementaria, denominada **clase Contract**, que especifica explícitamente el diseño del esquema de forma sistemática y autodocumentada.
 
@@ -11,7 +11,7 @@ Una forma adecuada de organizar una clase Contract es poner definiciones que sea
 Así quedaría en mi proyecto.
 [CheckListContract.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/CheckListContract.java)
 
-##Crear la base de datos extendiendo de SQLiteOpenHelper.
+## Crear la base de datos extendiendo de SQLiteOpenHelper.
 
 Al crear este manejador ten en cuenta definir los siguientes ingredientes:
  - El nombre de la base de datos y su versión actual.
@@ -61,11 +61,11 @@ Si queremos utilizar integridad referencial entre multiples tablas, !!!! No olvi
 
 El comando SQLite **PRAGMA** es un comando especial para el uso de varias variables de entorno y banderas de estado de SQLite. Para más información [PRAGMA](https://www.tutorialspoint.com/sqlite/sqlite_pragma.htm)
 
-##Crear Modelos Para La Base De Datos
+## Crear Modelos Para La Base De Datos
 
 Crear clases modelo permite representar los registros de la base de datos como entidades dentro de la app Android que pueden ayudarte a procesar eventos desde la vista. En nuestro caso tenemos dos entidades a representar([Deporte](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/Deporte.java), [Lista](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/Lista.java)).
 
-##CRUD Para La Base De Datos
+## CRUD Para La Base De Datos
 
 Todas las operaciones serán ejecutadas desde una clase auxiliar a la cuál denominaremos [OperacionesBD.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/OperacionesBD.java).
 
@@ -86,7 +86,7 @@ SQLite no autoincrementa la clave primaria. Tendremos que generar nosotros las c
 
 Uno de los requisitos de los ContentProvider es tener una columna _ID, como clave única. En este punto, hay que tener en cuenta, que SQLite sólo admite un campo como clave primaria. Por ello, utilizaremos una columna, autonumérica, como clave primaria. Esta columna va a ser nuestra BaseColums._ID.
 
-##Ingresar información en una base de datos
+## Ingresar información en una base de datos
 
 Insertamos los datos en la base de datos pasando un objeto **ContentValues** al método insert():
 
