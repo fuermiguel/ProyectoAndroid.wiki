@@ -1,4 +1,4 @@
-##Drawable
+## Drawable
 
 Es un recurso que puede ser dibujado en pantalla. Se encuentran en la carpeta “res”, dentro de alguna carpeta “drawable”
 
