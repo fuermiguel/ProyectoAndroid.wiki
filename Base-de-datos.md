@@ -44,7 +44,8 @@ Creamos una nueva clase llamada [CkekLisDbHelper.java](https://github.com/fuermi
         super(context, NOMBRE_BASE_DATOS, null, VERSION_ACTUAL);
     }
 
-Si queremos utilizar integridad referencial entre multiples tablas, <h2 style="background-color:#FF0000">!!!! No olvidar activar las llaves foraneas ¡¡¡¡¡.</h2>
+Si queremos utilizar integridad referencial entre multiples tablas, 
+<h2 style="background-color:#FF0000">!!!! No olvidar activar las llaves foraneas ¡¡¡¡¡.</h2>
 
      @Override
     public void onOpen(SQLiteDatabase db) {
