@@ -6,7 +6,7 @@ A continuación crearemos en Java, en el onCreate del fragment que mostrará la 
 
 Consultamos los deportes a través de la clase de java encargada y obtenemos un cursor con los deportes almacenados en la base de datos. Rellenamos el ArrayList con clases Deporte y lo pasamos todo al Adpater personalizado, que será el que pueble la lista con los datos y un layout personalizado.
 
-    		Cursor deportes = (new OperacionesBD()).obtenerDeportes(getActivity());
+    	        Cursor deportes = (new OperacionesBD()).obtenerDeportes(getActivity());
 		ArrayList<Deporte> lista_deportes= new ArrayList();
 
 		while (deportes.moveToNext()){
