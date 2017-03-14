@@ -21,7 +21,7 @@ Al crear este manejador ten en cuenta definir los siguientes ingredientes:
  - Los cambios precisos en las tablas por si deseas actualizar la base de datos.
  - Asegúrate de llamar a getWritableDatabase() o getReadableDatabase() en un subproceso en segundo plano, como con AsyncTask o IntentService.
 
-Vamos a usar el **patrón Singleton** para SQLite.
+Vamos a usar el [**patrón Singleton**](http://codecriticon.com/patron-singleton/) para SQLite.
 
 Creamos una nueva clase llamada [CkekLisDbHelper.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/ChekListDbHelper.java) que implementa un patrón singleton. El patrón Singleton se encarga de controlar que únicamente se crea una instancia de una clase en toda la aplicación mediante el uso de un único punto de acceso.
 
