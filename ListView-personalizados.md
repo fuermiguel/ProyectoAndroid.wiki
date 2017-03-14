@@ -34,7 +34,7 @@ Lo solucionamos con las SharedPreferences que hacian falta de todas formas para 
         if (checkBox.isChecked()) {
             editor.putString(detalle, "true");
         }else{
-            editor.remove(detalle);
+            editor.putString(detalle,"false");
         }
 
         editor.commit();
