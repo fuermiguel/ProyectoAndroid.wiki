@@ -7,3 +7,7 @@ El proyecto va a consistir en un aplicación android que muestre una vetana con 
 - Si se cierra la aplicación mantendrá el estado del checking.
 - Se podrá introducir nuevos deportes y su lista de checking asociada.
 
+<p align = "center">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Aplicacion/screenshot.jpg" width="200" height="300">
+</p>
+
