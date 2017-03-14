@@ -1,5 +1,5 @@
-##Utilizar fragmentos en una aplicación android
-###¿Qué es un fragmento?
+## Utilizar fragmentos en una aplicación android
+### ¿Qué es un fragmento?
 
 La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android debido a los múltiples tamaños de pantalla que estaban apareciendo en el mercado y a la capacidad de orientación de la interfaz (Landscape y Portrait). Estas características necesitaban dotar a las aplicaciones Android de la capacidad para adaptarse y responder a la interfaz de usuario sin importar el dispositivo.
 
@@ -13,7 +13,7 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 </p>
 - Otra ventaja de usarlos es que permiten crear diseños de interfaces de usuario de múltiples vistas. ¿Qué quiere decir eso?, que los fragmentos son imprescindibles para generar actividades con diseños dinámicos, como por ejemplo el uso de pestañas de navegación, expand and collapse, stacking, etc.
 
-###Ciclo de vida de un fragmento.
+### Ciclo de vida de un fragmento.
 
 Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemejan a las actividades. La diferencia esta en que el ciclo de vida de un fragmento depende del ciclo de vida de una actividad  y además un fragmento posee algunas características extras, ya que es muy común alterarlos en tiempo de ejecución
 
@@ -64,7 +64,7 @@ Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemej
         super.onDetach();
     }
 
-###Recomendaciones de como usar los métodos del ciclo de vida
+### Recomendaciones de como usar los métodos del ciclo de vida
 
 Fijar las callback para interactuar con el Activity durante onAttach():
 
@@ -139,7 +139,7 @@ Eliminar la referencia al Callback durante onDetach():
       super.onDetach();
     }
 
-###Creando un fragmento embebido
+### Creando un fragmento embebido
 
 Los fragmentos son representados en el API de Android por la clase Fragment, por lo que cada vez que vayamos a crear un fragmento personalizado debemos crear una nueva clase que herede sus propiedades y comportamientos. Cabe aclarar que también podemos usar subclases de fragmentos creadas previamente en el API de Android como por ejemplo el ListFragment, DialogFragment, PreferenceFragment, etc. 
 
@@ -156,7 +156,7 @@ Para ello sobrescribimos el método onCreateView() para retornar el View del fra
 
 Una cosa que hay que tener muy clara del método inflate() es **lo que lleva demasiado a confusión que inflar NO se refiere a insertar** unas Views en un ViewGroup, sino a poner los atributos de diseño del que podría ser el ViewGroup padre. Aquí seguramente surja la duda ¿Pero si cuando inflo se añaden las Views al ViewGroup? Y es que inflate() aparte de inflar, también tiene la opción de adjuntar (adjuntar es un valor añadido a la función inflate(), pero para nada adjuntar se refiere a inflar).  Lo que se infla es la nueva jerarquía de Views (el diseño) que les pasamos con los atributos de diseño del padre (con los atributos del ViewGroup contenedor). Es decir, le decimos a las nuevas Views el tamaño que tienen que tener para que quepan en el padre, la gravedad, entre otros. Pero no se muestra por pantalla lo inflado y por lo tanto no puede recibir eventos. Como conclusión diremos que inflate() realiza dos tareas, una inflar(parámetros) y otra adjuntar que si mostraría lo inflado. Ahora es cuando toma sentido el tercer parámetro del método que nos indica si adjuntar inmediatamente o no. En el caso de los fragments, no lo adjuntamos de inmediato porque lo hará el fragment en otro momento y nos saldría duplicado el conjunto de views.
 
-###¿Cómo añadir el fragmento a la actividad?
+### ¿Cómo añadir el fragmento a la actividad?
 Una vez creada la clase y el layout que representa nuestro fragmento debemos añadirlo a la actividad. Existen dos formas para realizar este proceso.
 
 La primera es de **manera estática**, embebido dentro del xml del layout de la activity. Este fragmento xml tendrá que hacer referencia a la clase del fragmento a insertar(Parámetro "name"), necesaria para crear la jerarquía.
@@ -183,7 +183,7 @@ Instancia un nuevo fragmento de la clase CountFragment y luego añadelo al layou
 
 Por último ordenamos que los cambios surtan efecto mediante el método commit() de la clase FragmentTransaction. Si estas familiarizado con transacciones en SQL, puedes relacionarlo con la instrucción COMMIT, ambas tienen un propósito muy similar.
 
-###Comunicación con fragmentos
+### Comunicación con fragmentos
 Los fragmentos deberían generalmente poderse comunicar unicamente con su actividad padre, permitiendo a la actividad manejar las entradas y salidas de datos del fragmento hacia otros fragmentos o activitys. Por lo tanto las activity padres de fragmentos son las que gestionan la actividad de los fragmentos hijos.
 
 Hay tres formas de comunicación entre los fragmentos y su actividad padre.
@@ -277,7 +277,7 @@ Para poder asignarle el listener al fragmento necesitamos buscarlo primero.
 		}
 	}
 
-###Añadir un fragmento en tiempo de ejecución
+### Añadir un fragmento en tiempo de ejecución
 
 El fragmento a añadir necesita un argumento item para poder rellenar el layout con los datos adecuados. Utilizaremos la **comunicación Bundle** para pasar este argumento al fragmento. 
 
