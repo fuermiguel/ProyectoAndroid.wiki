@@ -23,7 +23,7 @@ Al crear este manejador ten en cuenta definir los siguientes ingredientes:
 
 Vamos a usar el **patrón Singleton** para SQLite.
 
-Creamos una nueva clase llamada [CkekLisDbHelper.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/ChekListDbHelper.java) que implementa un patrón singleton. Esto significa, poner su constructor principal como privado, definir un miembro estático de la clase y generar un método estático que permita la obtención del único miembro.
+Creamos una nueva clase llamada [CkekLisDbHelper.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/ChekListDbHelper.java) que implementa un patrón singleton. Esto significa, poner su constructor principal como privado, definir un miembro estático de la clase y generar un método estático que permita la obtención del único miembro.
 
     private static ChekListDbHelper sInstance;
 
