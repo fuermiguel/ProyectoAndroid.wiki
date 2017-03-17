@@ -9,7 +9,7 @@ Una forma adecuada de organizar una clase Contract es poner definiciones que sea
 **Nota:** Mediante la implementación de la **interfaz BaseColumns**, tu clase interna puede heredar un campo de clave principal llamado _ID cuya existencia preverán algunas clases de Android como los adaptadores de cursores. Esto no es obligatorio, pero puede ayudar a que la base de datos trabaje de forma armoniosa con el marco de Android. Nosotros lo usamos como clave primaria autoincremental en nuestras tablas. 
 
 Así quedaría en mi proyecto.
-[CheckListContract.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/CheckListContract.java)
+[CheckListContract.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/CheckListContract.java)
 
 ## Crear la base de datos extendiendo de SQLiteOpenHelper.
 
@@ -63,11 +63,11 @@ El comando SQLite **PRAGMA** es un comando especial para el uso de varias variab
 
 ## Crear Modelos Para La Base De Datos
 
-Crear clases modelo permite representar los registros de la base de datos como entidades dentro de la app Android que pueden ayudarte a procesar eventos desde la vista. En nuestro caso tenemos dos entidades a representar([Deporte](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/Deporte.java), [Lista](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/Lista.java)).
+Crear clases modelo permite representar los registros de la base de datos como entidades dentro de la app Android que pueden ayudarte a procesar eventos desde la vista. En nuestro caso tenemos dos entidades a representar([Deporte](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/Deporte.java), [Lista](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/Lista.java)).
 
 ## CRUD Para La Base De Datos
 
-Todas las operaciones serán ejecutadas desde una clase auxiliar a la cuál denominaremos [OperacionesBD.java](https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/app/src/main/java/com/codepath/example/masterdetailmanual/OperacionesBD.java).
+Todas las operaciones serán ejecutadas desde una clase auxiliar a la cuál denominaremos [OperacionesBD.java](https://github.com/fuermiguel/ProyectoAndroid/blob/master/app/src/main/java/com/codepath/example/masterdetailmanual/OperacionesBD.java).
 
 Uno de los requisitos de los ContentProvider es tener una columna _ID, como clave única. En este punto, hay que tener en cuenta, que SQLite sólo admite un campo como clave primaria. Por ello, utilizaremos una columna, autonumérica, como clave primaria. Esta columna va a ser nuestra BaseColums._ID.
 
