@@ -11,12 +11,12 @@ El proyecto va a consistir en un aplicación android que muestre una vetana con 
 <tr>
 <th>
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Aplicacion/screenshot.jpg" width="300" height="400">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/master/ImagenesWiki/Aplicacion/screenshot.jpg" width="300" height="400">
 </p>
 </th>
 <th>
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Aplicacion/screenshot(1).jpg" width="300" height="400">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/master/ImagenesWiki/Aplicacion/screenshot(1).jpg" width="300" height="400">
 </p>
 </tr>
 
