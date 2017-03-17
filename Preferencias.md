@@ -16,6 +16,21 @@ Para escribir valores, hacer lo siguiente:
 - Confirmar los nuevos valores con commit().
 
 Para leer valores, usar métodos de SharedPreferences, como getBoolean() y getString().
+Cuando seleccionamos un elemento de la lista tenemos que almacenarlo en el archivo de preferencias para poder saber a posteriori que elementos estaban seleccionados.
+
+    @Override
+	public void onCheckBoxSelected(View i, String detalle, ArrayList datos) {
+		//Guardo en sharedPreferences la selección del checkbox
+		SharedPreferences preferences = getSharedPreferences("MisPreferencias", MODE_PRIVATE);
+		SharedPreferences.Editor editor = preferences.edit();
+
+		CheckBox checkBox = (CheckBox) i;
+                //Si está seleccionado guardo como key detalle(descripción del producto) y como value un true.
+		if (checkBox.isChecked()) {
+			editor.putString(detalle, "true");
+		}else{
+			editor.putString(detalle,"false");
+		}
 
 Dentro del adaptador del listview de la lista a chequear tenemos que consultar que elementos de la lista están seleccionados. Utilizamos el método getAll() que nos devuelve un Map con todas las entradas del archivo.
     
