@@ -5,11 +5,11 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 
 - Un fragmento es una sección “modular” de interfaz de usuario embebida dentro de una actividad anfitriona, el cual permite versatilidad y optimización de diseño. Se trata de miniactividades contenidas dentro de una actividad anfitriona, manejando su propio diseño (un recurso layout propio) y ciclo de vida, recibiendo sus propios eventos de entrada, y pudiendose añadir o eliminar mientras la actividad se está ejecutando.
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/android-fragmento.jpg" width="200" height="300">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/master/ImagenesWiki/Fragments/android-fragmento.jpg" width="200" height="300">
 </p>
 - Estas nuevas entidades permiten reusar código y ahorrar tiempo de diseño a la hora de desarrollar una aplicación. Los fragmentos facilitan el despliegue de las aplicaciones en cualquier tipo de tamaño de pantalla y orientación.
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/fragmento-expand-collapse.jpg" width="360" height="300">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/master/ImagenesWiki/Fragments/fragmento-expand-collapse.jpg" width="360" height="300">
 </p>
 - Otra ventaja de usarlos es que permiten crear diseños de interfaces de usuario de múltiples vistas. ¿Qué quiere decir eso?, que los fragmentos son imprescindibles para generar actividades con diseños dinámicos, como por ejemplo el uso de pestañas de navegación, expand and collapse, stacking, etc.
 
@@ -18,7 +18,7 @@ La necesidad de usar fragmentos nace con la versión 3.0 (API 11) de Android deb
 Como habíamos mencionado, los fragmentos tienen un ciclo de vida que los asemejan a las actividades. La diferencia esta en que el ciclo de vida de un fragmento depende del ciclo de vida de una actividad  y además un fragmento posee algunas características extras, ya que es muy común alterarlos en tiempo de ejecución
 
 <p align = "center">
-<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/eliminar_ids/ImagenesWiki/Fragments/Ciclo-de-vida-explicado-de-un-fragmento-o-Fragment-de-Android-www.Jarroba.com_.png" width="350" height="700">
+<img src="https://github.com/fuermiguel/ProyectoAndroid/blob/master/ImagenesWiki/Fragments/Ciclo-de-vida-explicado-de-un-fragmento-o-Fragment-de-Android-www.Jarroba.com_.png" width="350" height="700">
 </p>
 
     //El fragment se ha adjuntado al Activity
