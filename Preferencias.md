@@ -5,7 +5,8 @@ La clase de SharedPreferences ofrece un marco general que te permite guardar y r
 Necesitamos un objeto de SharedPreferences para la aplicación, hay que guardar los elementos seleccionados en la lista de checking.
 
 Vamos a usar getPreferences()
-- **getPreferences()**: usamos esta opción porque solo necesitamos un archivo de preferencias para la actividad. Debido a que este será el único archivo de preferencias para la actividad, no hace falta proporcionarle un nombre.
+- **getPreferences()**: usamos esta opción si solo necesitamos un archivo de preferencias para la actividad. Debido a que este será el único archivo de preferencias para la actividad, no hace falta proporcionarle un nombre.
+- **getSharedPreferences**: Usamos esta opción si le ponemos nombre al archivo.
 
 Como los valores a guardar están en un fragments habrá que utilizar las preferencias compartidas dentro del fragmnet.
 
@@ -16,6 +17,8 @@ Para escribir valores, hacer lo siguiente:
 - Confirmar los nuevos valores con commit().
 
 Para leer valores, usar métodos de SharedPreferences, como getBoolean() y getString().
+
+
 Cuando seleccionamos un elemento de la lista tenemos que almacenarlo en el archivo de preferencias para poder saber a posteriori que elementos estaban seleccionados.
 
     @Override
@@ -46,5 +49,6 @@ Dentro del adaptador del listview de la lista a chequear tenemos que consultar q
             }
         }
 
+**Nota** Solo se usa un archivo de preferencias, por lo que no se podrán manejar multiples listas de manera simultanea. Una mejora sería utilizar un archivo de preferencias por cada lista(deporte).
 Referencias:
 https://www.tutorialspoint.com/android/android_shared_preferences.htm
