@@ -1,4 +1,4 @@
-##Cómo utilizar las preferencias compartidas
+## Cómo utilizar las preferencias compartidas
 
 La clase de SharedPreferences ofrece un marco general que te permite guardar y recuperar pares clave-valor persistentes de tipos de datos primitivos. Puedes usar SharedPreferences para guardar todos los tipos de datos primitivos: booleanos, elementos flotantes, valores enteros, valores largos y strings. Estos datos se conservarán de una sesión de usuario a otra (incluso si tu aplicación finaliza).
 
