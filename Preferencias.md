@@ -17,5 +17,19 @@ Para escribir valores, hacer lo siguiente:
 
 Para leer valores, usar métodos de SharedPreferences, como getBoolean() y getString().
 
+Dentro del adaptador del listview de la lista a chequear tenemos que consultar que elementos de la lista están seleccionados. Utilizamos el método getAll() que nos devuelve un Map con todas las entradas del archivo.
+    
+    //Obtenemos los valores almacenados en preferences
+        SharedPreferences preferences = activity.getSharedPreferences("MisPreferencias", MODE_PRIVATE);
+        if (preferences != null) {
+            Map<String, ?> allEntries = preferences.getAll();
+            for (Map.Entry<String, ?> entry : allEntries.entrySet()) {
+                if (entry.getKey().equals(detalle_lista.getText().toString()) &&
+                        entry.getValue().toString().equals("true")) {
+                    checkBox.setChecked(true);
+                }
+            }
+        }
+
 Referencias:
 https://www.tutorialspoint.com/android/android_shared_preferences.htm
