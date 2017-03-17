@@ -20,7 +20,3 @@ El proyecto va a consistir en un aplicación android que muestre una vetana con 
 </p>
 </tr>
 
-
-
-
-
