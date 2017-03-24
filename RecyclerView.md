@@ -13,3 +13,5 @@ RecyclerView te proporciona estos administradores de diseño incorporados:
 - **StaggeredGridLayoutManager** muestra elementos en una cuadrícula escalonada.
 
 Para crear un administrador de diseño personalizado, extiende la clase **RecyclerView.LayoutManager**.
+
+El adaptador proporciona acceso a los elementos en tu conjunto de datos, crea vistas para los elementos y reemplaza el contenido de algunas de las vistas con estos elementos de datos nuevos cuando el elemento original ya no está visible.
