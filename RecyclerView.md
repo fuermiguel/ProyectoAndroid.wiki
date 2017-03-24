@@ -8,8 +8,8 @@ Para usar el widget RecyclerView, tienes que especificar un **adaptador** y un *
 Un administrador de diseño posiciona las vistas de artículos dentro de un RecyclerView y determina cuándo volver a usar las vistas de elementos que ya no están visibles para el usuario
 
 RecyclerView te proporciona estos administradores de diseño incorporados:
-- LinearLayoutManager muestra elementos en una lista de desplazamiento horizontal o vertical.
-- GridLayoutManager muestra elementos en una cuadrícula.
-- StaggeredGridLayoutManager muestra elementos en una cuadrícula escalonada.
+- **LinearLayoutManager** muestra elementos en una lista de desplazamiento horizontal o vertical.
+- **GridLayoutManager** muestra elementos en una cuadrícula.
+- **StaggeredGridLayoutManager** muestra elementos en una cuadrícula escalonada.
 
 Para crear un administrador de diseño personalizado, extiende la clase **RecyclerView.LayoutManager**.
